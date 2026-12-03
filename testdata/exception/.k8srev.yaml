@@ -1,0 +1,5 @@
+# Accepted risks for this folder.
+exceptions:
+  - rule: SK045-R01
+    workload: Deployment/web
+    reason: sized by the platform team, tracked in a ticket
