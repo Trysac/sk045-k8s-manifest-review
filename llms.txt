@@ -1,0 +1,17 @@
+# k8s-manifest-review
+
+> `k8srev` reviews rendered Kubernetes manifests for resources, probes, securityContext, PDB and RBAC. It explains each finding, gives the exact field path and prints a minimal YAML patch. It works on files only: no cluster access, no network, no environment reads. Standard library only. Go module `github.com/Trysac/sk045-k8s-manifest-review`, MIT licensed, Go >= 1.22, standard library only.
+
+## Docs
+
+- [README](README.md): problem, install, usage example
+- [AGENTS](AGENTS.md): commands, folder map, conventions, limits
+- [Architecture](docs/ARCHITECTURE.md): packages and their roles
+- [Usage](docs/usage.md): commands, flags and exit codes
+- [Rules](docs/rules.md): rule catalogue
+
+## Optional
+
+- [Testing](docs/TESTING.md): how the tests are organised
+- [Stack](docs/STACK.md): tools used and discarded
+- [Changelog](CHANGELOG.md): release history
